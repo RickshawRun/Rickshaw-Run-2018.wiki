@@ -1,2 +1,1 @@
-![](https://flic.kr/p/Kajo5Q][img]https://c1.staticflickr.com/8/7612/28328775792_c8be11d00e_s.jpg[/img][/url][url=https://flic.kr/p/Kajo5Q]rickshaw[/url] by [url=https://www.flickr.com/photos/142402543@N04/)
-![rickshaw](https://www.flickr.com/gp/142402543@N04/123676)
+![rickshaw](https://www.flickr.com/gp/142402543@N04/8FWj1k)
