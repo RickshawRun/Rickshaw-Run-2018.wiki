@@ -1,1 +1,1 @@
-![rickshaw](https://www.flickr.com/gp/142402543@N04/8FWj1k)
+![rickshaw](https://www.flickr.com/x/t/0090009/gp/142402543@N04/Qi7w42)
